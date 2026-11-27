@@ -30,7 +30,7 @@
         <button class="theme-toggle" type="button" aria-label="Switch color theme">
           <span class="theme-toggle-icon" aria-hidden="true">☾</span>
         </button>
-        <button class="nav-toggle" aria-label="Toggle menu">
+        <button class="nav-toggle" aria-label="Toggle navigation menu">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -40,7 +40,7 @@
   <main class="resume-main">
 
     <!-- BIO + PHOTO -->
-    <section id="about" class="content-section resume-hero" tabindex="-1">
+    <section id="about" class="content-section resume-hero" data-scroll-fade tabindex="-1">
       <div class="resume-bio">
         <p class="hero-glyph">𓆝 𓆟 𓆞</p>
         <h1 class="resume-title">About Me</h1>
@@ -52,7 +52,7 @@
             Lilly</a> this summer, I worked on pharmacokinetic and pharmacodynamic modeling and previously interned at <a
             href="assets/img/2025_DANG_D_Summer_InternPoster_FINAL.pdf" target="_blank"
             rel="noopener noreferrer">Novartis</a>
-          developing machine learning models to predict tumorigenic potential. Currently I'm at the Broad Institute, building pipelines for CRISPR screen data analysis.
+          developing machine learning models to predict tumorigenic potential. Currently I'm at the Broad Institute, building graphs for gene perturbation prediction.
 
         </p>
         <p class="resume-body">
@@ -63,7 +63,7 @@
         </p>
         <div class="project-links">
           <a href="assets/img/Dominique_Dang_Resume.pdf" target="_blank" rel="noopener noreferrer"
-            class="project-open">View resume (updated August 2026) <span aria-hidden="true">↗</span></a>
+            class="project-open">View resume (updated Sept 2026) <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div class="resume-photo">
@@ -75,7 +75,7 @@
     </section>
 
     <!-- EDUCATION -->
-    <section id="education" class="content-section" tabindex="-1">
+    <section id="education" class="content-section" data-scroll-fade tabindex="-1">
       <h2 class="section-label">education</h2>
       <div class="resume-block">
         <div class="resume-block-header">
@@ -90,7 +90,7 @@
     </section>
 
     <!-- RESEARCH & WORK -->
-    <section id="research" class="content-section" tabindex="-1">
+    <section id="research" class="content-section" data-scroll-fade tabindex="-1">
       <h2 class="section-label">research &amp; work</h2>
 
       <div class="resume-block">
@@ -192,7 +192,7 @@
     </section>
 
     <!-- AWARDS -->
-    <section id="awards" class="content-section" tabindex="-1">
+    <section id="awards" class="content-section" data-scroll-fade tabindex="-1">
       <h2 class="section-label">awards</h2>
       <div class="awards-list">
         <div class="award-item">
@@ -226,7 +226,7 @@
     </section>
 
     <!-- LEADERSHIP -->
-    <section id="leadership" class="content-section" tabindex="-1">
+    <section id="leadership" class="content-section" data-scroll-fade tabindex="-1">
       <h2 class="section-label">leadership</h2>
 
       <div class="resume-block">
@@ -292,7 +292,7 @@
 
 
     <!-- MAKING THINGS -->
-    <section id="making" class="content-section" tabindex="-1">
+    <section id="making" class="content-section" data-scroll-fade tabindex="-1">
       <h2 class="section-label">Side Quests</h2>
 
       <div class="making-list">
@@ -301,21 +301,21 @@
           <p class="making-description">Drawing, storyboarding, and creating a nonfiction comic about the creator of
             Wonder Woman.</p>
           <a class="project-open" href="assets/img/Dominique_Dang_Comic.pdf" target="_blank"
-            rel="noopener noreferrer">View comic <span aria-hidden="true">↗</span></a>
+            rel="noopener noreferrer">Read the comic <span aria-hidden="true">↗</span></a>
         </article>
 
         <article class="making-entry" aria-labelledby="making-pottery-title">
           <h3 id="making-pottery-title" class="making-title">Pottery</h3>
           <p class="making-description">Learning to center clay (and make taller vases).</p>
           <a class="project-open" href="https://dddang.notion.site/pottery-006e74b482fd8302a98e0162a89746cb"
-            target="_blank" rel="noopener noreferrer">View pottery <span aria-hidden="true">↗</span></a>
+            target="_blank" rel="noopener noreferrer">See my pottery <span aria-hidden="true">↗</span></a>
         </article>
 
         <article class="making-entry" aria-labelledby="making-wales-title">
           <h3 id="making-wales-title" class="making-title">Teaching</h3>
           <p class="making-description">Jan 2026 MIT Global Teaching Lab Photos from Wales, where there are more sheep
             than people!</p>
-          <a class="project-open" href="wales.html" target="_blank" rel="noopener noreferrer">View photos <span
+          <a class="project-open" href="wales.html" target="_blank" rel="noopener noreferrer">Browse the photos <span
               aria-hidden="true">↗</span></a>
         </article>
 
@@ -404,6 +404,7 @@
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
   <script src="assets/js/section-navigation.js" defer></script>
+  <script src="assets/js/section-fade.js" defer></script>
 </body>
 
 </html>

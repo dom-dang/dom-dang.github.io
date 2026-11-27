@@ -4,9 +4,9 @@
   --sage-light: rgba(129, 178, 154, 0.2);
   --sage-dark: #3d6f5c;
   --rose: #e07a5f;
-  --rose-light: #f4f1de;
+  --rose-light: #f8e5eb;
   --rose-dark: #91402d;
-  --cream: #fff;
+  --page-bg: #fff;
   --surface: #fff;
   --surface-elevated: #fff;
   --charcoal: #111;
@@ -16,7 +16,7 @@
   --dot: rgba(17, 17, 17, 0.2);
   --tooltip-bg: rgba(61, 64, 91, 0.94);
   --tooltip-text: #fff;
-  --lightbox-bg: rgba(244, 241, 222, 0.96);
+  --lightbox-bg: rgba(255, 255, 255, 0.96);
   --close-filter: none;
   --page-width: 1140px;
   --font-serif: 'Lora', Georgia, serif;
@@ -31,9 +31,9 @@
   --sage-light: rgba(129, 178, 154, 0.22);
   --sage-dark: #b9ddcb;
   --rose: #e9a6b5;
-  --rose-light: rgba(244, 241, 222, 0.17);
+  --rose-light: rgba(233, 166, 181, 0.17);
   --rose-dark: #ffc3b2;
-  --cream: #1c2f4a;
+  --page-bg: #1c2f4a;
   --surface: #102A43;
   --surface-elevated: #102A43;
   --charcoal: #fff;
@@ -62,7 +62,7 @@ html {
 
 body {
   font-family: var(--font-serif);
-  background: var(--cream);
+  background: var(--page-bg);
   color: var(--charcoal);
   line-height: 1.7;
   font-size: 1rem;
@@ -128,7 +128,7 @@ p:last-child {
   position: sticky;
   top: 0;
   z-index: 200;
-  background: var(--cream);
+  background: var(--page-bg);
   border-bottom: 1px solid var(--border);
 }
 
@@ -271,6 +271,17 @@ main {
 
 .content-section {
   padding: 3rem 2rem 3.5rem;
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  [data-scroll-fade] {
+    opacity: var(--section-opacity, 1);
+  }
+
+  [data-scroll-fade]:focus-visible,
+  [data-scroll-fade]:has(:focus-visible) {
+    opacity: 1;
+  }
 }
 
 /* ── Hero ────────────────────────────────────────────────── */
@@ -454,13 +465,14 @@ main {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   letter-spacing: 0.05em;
-  padding: 0.3rem 0.85rem;
-  border: 1px solid var(--border);
-  border-radius: 100px;
+  padding: 0.3rem 0.65rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
   background: transparent;
   color: var(--muted);
   cursor: pointer;
-  transition: all 0.2s;
+  transition: border-color 0.2s, color 0.2s;
 }
 
 .filter-btn:hover {
@@ -469,8 +481,7 @@ main {
 }
 
 .filter-btn.active {
-  background: var(--sage-light);
-  border-color: var(--sage);
+  border-color: var(--sage-dark);
   color: var(--sage-dark);
 }
 
@@ -488,7 +499,7 @@ main {
   scroll-margin-top: 5.5rem;
 }
 
-#portfolio > .section-label {
+#portfolio .section-label {
   font-weight: 400;
   line-height: 1.7;
 }
@@ -814,10 +825,6 @@ main {
   margin-bottom: 0.5rem;
 }
 
-.wales-page .page-title em {
-  font-style: italic;
-}
-
 .wales-page .page-sub {
   font-size: 0.78rem;
   color: var(--charcoal);
@@ -1082,7 +1089,7 @@ main {
 .modal-header {
   border-bottom: 1px solid var(--border);
   padding: 1.1rem 1.5rem;
-  background: var(--cream);
+  background: var(--page-bg);
 }
 
 .modal-title {
@@ -1308,7 +1315,7 @@ main {
   position: absolute;
   right: 100%;
   padding: 0.1rem 0.4rem;
-  background: var(--cream);
+  background: var(--page-bg);
   color: var(--charcoal);
   font-family: var(--font-mono);
   font-size: 0.65rem;

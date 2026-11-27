@@ -30,7 +30,7 @@
         <button class="theme-toggle" type="button" aria-label="Switch color theme">
           <span class="theme-toggle-icon" aria-hidden="true">☾</span>
         </button>
-        <button class="nav-toggle" aria-label="Toggle menu">
+        <button class="nav-toggle" aria-label="Toggle navigation menu">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -40,7 +40,7 @@
   <main>
 
     <!-- HERO -->
-    <section class="hero-section home-intro">
+    <section class="hero-section home-intro" data-scroll-fade>
       <div class="home-intro-greeting">
         <h1>hi, I'm Dom</h1>
         <button class="home-intro-fish" type="button" aria-label="Make the fish splash into its puddle">
@@ -64,16 +64,17 @@
 
     <!-- PORTFOLIO -->
     <section id="portfolio" class="content-section">
-      <h2 class="section-label">research &amp; projects</h2>
-
-      <div class="filter-bar" role="group" aria-label="Filter projects">
-        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">all</button>
-        <button class="filter-btn" type="button" data-filter="research" aria-pressed="false">research</button>
-        <button class="filter-btn" type="button" data-filter="other" aria-pressed="false">projects</button>
-      </div>
+      <header data-scroll-fade>
+        <h2 class="section-label">research &amp; projects</h2>
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">all</button>
+          <button class="filter-btn" type="button" data-filter="research" aria-pressed="false">research</button>
+          <button class="filter-btn" type="button" data-filter="other" aria-pressed="false">projects</button>
+        </div>
+      </header>
 
       <div class="project-list" id="projectList">
-        <article id="project-novartis" class="project-row" data-category="research" aria-labelledby="project-novartis-heading" tabindex="-1">
+        <article id="project-novartis" class="project-row" data-scroll-fade data-category="research" aria-labelledby="project-novartis-heading" tabindex="-1">
           <figure class="project-visual project-poster">
             <a class="poster-link" href="assets/img/Novartis_poster.png" target="_blank" rel="noopener noreferrer" aria-label="Open Novartis poster at full size">
               <img src="assets/img/Novartis_poster.png" alt="Poster: Predicting Tumorigenic Potential of Human Cancer Cell Lines in Mice" width="2450" height="1844" loading="lazy">
@@ -97,13 +98,13 @@
               <li>3rd Place: Poster Display &amp; Presentation</li>
             </ul>
             <div class="project-links">
-              <a class="project-open" href="assets/img/Dang_et_al.pdf" target="_blank" rel="noopener noreferrer">View paper <span aria-hidden="true">↗</span></a> <a class="project-open" href="assets/img/2025_DANG_D_Summer_InternPoster_FINAL.pdf" target="_blank" rel="noopener noreferrer">View poster <span aria-hidden="true">↗</span></a>
+              <a class="project-open" href="assets/img/Dang_et_al.pdf" target="_blank" rel="noopener noreferrer">Read the paper <span aria-hidden="true">↗</span></a> <a class="project-open" href="assets/img/2025_DANG_D_Summer_InternPoster_FINAL.pdf" target="_blank" rel="noopener noreferrer">View the poster <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </article>
 
         <div class="project-text-pair" data-project-group>
-          <article id="project-calo" class="project-copy project-text-only" data-category="research" aria-labelledby="project-calo-heading" tabindex="-1">
+          <article id="project-calo" class="project-copy project-text-only" data-scroll-fade data-category="research" aria-labelledby="project-calo-heading" tabindex="-1">
             <h3 id="project-calo-heading" class="project-name">Eliezer Calo Lab: tRNA Analysis via Nanopore Sequencing</h3>
             <p class="project-meta">research · Jan – Aug 2025</p>
             <p class="project-summary">Evaluated Nanopore tRNA sequencing for quantifying tRNA abundance and detecting fragments, focusing on maturation defects and fragment accumulation following DDX1 perturbation.</p>
@@ -113,11 +114,11 @@
                 <li>NanoPlot for read quality control, BWA for alignment, and DESeq2 for differential expression</li>
             </ul>
             <div class="project-links">
-              <a class="project-open" href="https://github.com/dom-dang/calolab" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a>
+              <a class="project-open" href="https://github.com/dom-dang/calolab" target="_blank" rel="noopener noreferrer">Browse the code <span aria-hidden="true">↗</span></a>
               <a class="project-open" href="https://www.calolab.mit.edu/" target="_blank" rel="noopener noreferrer">Lab website <span aria-hidden="true">↗</span></a>
             </div>
           </article>
-          <article id="project-hansen" class="project-copy project-text-only" data-category="research" aria-labelledby="project-hansen-heading" tabindex="-1">
+          <article id="project-hansen" class="project-copy project-text-only" data-scroll-fade data-category="research" aria-labelledby="project-hansen-heading" tabindex="-1">
             <h3 id="project-hansen-heading" class="project-name">Anders Sejr Hansen Lab: Bidirectional Promoters</h3>
             <p class="project-meta">research · Jan 2024 – Jan 2025</p>
             <p class="project-summary">Characterized bidirectional promoters as a tool for gene co-expression.</p>
@@ -133,7 +134,7 @@
           </article>
         </div>
 
-        <article id="project-momentum" class="project-row project-row-reversed" data-category="other" aria-labelledby="project-momentum-heading" tabindex="-1">
+        <article id="project-momentum" class="project-row project-row-reversed" data-scroll-fade data-category="other" aria-labelledby="project-momentum-heading" tabindex="-1">
           <div id="momentumCarousel" class="carousel slide project-gallery project-visual" data-bs-ride="carousel" data-bs-interval="5000" data-bs-keyboard="true" data-bs-pause="false" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Blue Origin Momentum images">
             <div class="carousel-inner">
               <div class="carousel-item active">
@@ -176,7 +177,7 @@
           </div>
         </article>
 
-        <article id="project-catmosphere" class="project-row" data-category="other" aria-labelledby="project-catmosphere-heading" tabindex="-1">
+        <article id="project-catmosphere" class="project-row" data-scroll-fade data-category="other" aria-labelledby="project-catmosphere-heading" tabindex="-1">
           <div id="hackmitCarousel" class="carousel slide project-gallery project-visual" data-bs-ride="carousel" data-bs-interval="5000" data-bs-keyboard="true" data-bs-pause="false" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Catmosphere images">
             <div class="carousel-inner">
               <div class="carousel-item active">
@@ -215,7 +216,7 @@
           </div>
         </article>
 
-        <article id="project-amini" class="project-row project-row-reversed" data-category="research" aria-labelledby="project-amini-heading" tabindex="-1">
+        <article id="project-amini" class="project-row project-row-reversed" data-scroll-fade data-category="research" aria-labelledby="project-amini-heading" tabindex="-1">
           <figure class="project-visual project-poster">
             <a class="poster-link" href="assets/img/Amini Lab - Tricuspid Valve Poster.pptx.png" target="_blank" rel="noopener noreferrer" aria-label="Open Amini Lab poster at full size">
               <img src="assets/img/Amini Lab - Tricuspid Valve Poster.pptx.png" alt="Poster: Biomechanical Properties of the Porcine Tricuspid Valve Remained Unchanged Over Time" width="2500" height="1875" loading="lazy">
@@ -232,7 +233,7 @@
                 <li>MATLAB for biomechanics data analysis</li>
             </ul>
             <div class="project-links">
-              <a class="project-open" href="https://doi.org/10.1115/1.4062477" target="_blank" rel="noopener noreferrer">View paper <span aria-hidden="true">↗</span></a> <a class="project-open" href="assets/img/Amini Lab - Tricuspid Valve Poster.pptx.png" target="_blank" rel="noopener noreferrer">View poster <span aria-hidden="true">↗</span></a>
+              <a class="project-open" href="https://doi.org/10.1115/1.4062477" target="_blank" rel="noopener noreferrer">Read the paper <span aria-hidden="true">↗</span></a> <a class="project-open" href="assets/img/Amini Lab - Tricuspid Valve Poster.pptx.png" target="_blank" rel="noopener noreferrer">View the poster <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </article>
@@ -270,6 +271,7 @@
   <script src="assets/js/home-intro.js" defer></script>
   <script src="assets/js/projects.js" defer></script>
   <script src="assets/js/section-navigation.js" defer></script>
+  <script src="assets/js/section-fade.js" defer></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script>
     // Mobile nav toggle
